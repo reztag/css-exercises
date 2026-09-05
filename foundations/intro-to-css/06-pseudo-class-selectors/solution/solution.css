@@ -1,0 +1,26 @@
+nav {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  display: flex;
+  gap: 24px;
+}
+
+/* SOLUTION */
+
+a:link {
+  color: blue;
+  text-decoration: none;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: darkblue;
+  text-decoration: underline;
+}
+
+a:active {
+  color: red;
+}
